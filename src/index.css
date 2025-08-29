@@ -11,3 +11,88 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.container{
+  background-color: #FF9B00;
+}
+a{
+  text-decoration: none;
+  color: #424242;
+}
+.image{
+  float: left;
+  clip-path: circle(50%);
+  shape-outside: circle(50%);
+  padding: 20px;
+  border: 2px solid #FFE100;
+  margin-left: 20px;
+}
+.imageicon{
+  margin: 0 20px 0 20px;
+  
+}
+.about{
+  text-align:left;
+  padding-left: 200px;
+  padding-top: 60px;
+}
+/* Skills Section */
+#skills {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+#skills h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.skill-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card i {
+  font-size: 40px;
+  color: #007bff;
+}
+
+.skill-card h3 {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #444;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.Exp{
+  padding: 20px 0 0 50px;
+}
+.footer{
+  padding: 100px;
+}
+.navlogo{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.dropdown{
+  border: none;
+}
+.navbar-nav{
+  text-align: right;
+}
