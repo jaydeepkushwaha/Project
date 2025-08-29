@@ -6,7 +6,7 @@ function Experiance() {
         <div className="container p-5">
             <div className="Exp">
                 <div>
-                    <h1><i class="fas fa-briefcase imageicon"></i> Experience</h1>
+                    <h1 style={{marginBottom:"20px"}}><i class="fas fa-briefcase imageicon"></i> Experience</h1>
                 </div>
                 <div>
                     <h2>MERN Stack Web Application Development</h2>
